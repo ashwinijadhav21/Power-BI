@@ -2,7 +2,7 @@
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](dashboard.png)
+![HR Analytics Dashboard](HR_analytics_dashboard.png)
 
 An interactive HR analytics dashboard developed using Microsoft Power BI to analyze employee demographics, workforce distribution, and employee attrition.
 
